@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">R</div><div class="brand-name">RoomGo</div></div>
+    <div class="topnav">
+      <div class="topnav-item active">Поиск номеров</div>
+      <div class="topnav-item">Мои брони</div>
+      <div class="topnav-item">Отели</div>
+      <div class="topnav-item">Отзывы</div>
+    </div>
+    <div class="avatar">ЕС</div>
+  </div>
+
+  <div class="searchbar">
+    <div class="search-field"><div class="search-label">Куда</div><div class="search-input active">Санкт-Петербург</div></div>
+    <div class="search-field"><div class="search-label">Заезд</div><div class="search-input">17 ноября</div></div>
+    <div class="search-field"><div class="search-label">Выезд</div><div class="search-input">20 ноября</div></div>
+    <div class="search-field"><div class="search-label">Гости</div><div class="search-input">2 взрослых</div></div>
+    <div class="search-btn">Найти номер</div>
+  </div>
+
+  <div class="layout">
+    <div class="filters">
+      <div class="filter-block">
+        <div class="filter-title">Даты</div>
+        <div class="date-pill active"><div class="date-pill-day">Пн</div><div class="date-pill-num">17</div></div>
+        <div class="date-pill"><div class="date-pill-day">Вт</div><div class="date-pill-num">18</div></div>
+        <div class="date-pill"><div class="date-pill-day">Ср</div><div class="date-pill-num">19</div></div>
+        <div class="date-pill"><div class="date-pill-day">Чт</div><div class="date-pill-num">20</div></div>
+      </div>
+    </div>
+
+    <div class="center">
+      <div class="center-head">
+        <div><div class="section-title">Доступные номера</div><div class="section-sub">Цены за ночь, включая налоги</div></div>
+      </div>
+      <div class="grid2">
+        <div class="room-card">
+          <div class="room-img img-1"></div>
+          <div class="room-name-row"><div class="room-name">Стандарт с видом на канал</div><div class="badge">Хит</div></div>
+          <div class="room-meta">22 м² · двуспальная кровать · завтрак</div>
+          <div class="room-bottom"><div class="room-price">4 900 ₽ <span>/ ночь</span></div><div class="btn btn-primary">Забронировать</div></div>
+        </div>
+        <div class="room-card">
+          <div class="room-img img-2"></div>
+          <div class="room-name-row"><div class="room-name">Делюкс с террасой</div><div class="badge">Новый</div></div>
+          <div class="room-meta">34 м² · king-size · панорамные окна</div>
+          <div class="room-bottom"><div class="room-price">8 400 ₽ <span>/ ночь</span></div><div class="btn btn-primary">Забронировать</div></div>
+        </div>
+        <div class="room-card">
+          <div class="room-img img-3"></div>
+          <div class="room-name-row"><div class="room-name">Люкс «Панорама»</div></div>
+          <div class="room-meta">48 м² · гостиная · ванна с видом</div>
+          <div class="room-bottom"><div class="room-price">12 700 ₽ <span>/ ночь</span></div><div class="btn btn-disabled">Нет мест</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="aside">
+      <div class="card">
+        <div class="section-title" style="font-size:20px;">Бронирование</div>
+        <div class="steps">
+          <div class="step"><div class="step-bar done"></div><div class="step-label done">1. Номер</div></div>
+          <div class="step"><div class="step-bar done"></div><div class="step-label done">2. Гости</div></div>
+          <div class="step"><div class="step-bar current"></div><div class="step-label current">3. Оплата</div></div>
+          <div class="step"><div class="step-bar"></div><div class="step-label">4. Готово</div></div>
+        </div>
+        <div><div class="field-label">Имя и фамилия</div><div class="input">Елена Смирнова</div></div>
+        <div><div class="field-label">Телефон</div><div class="input error">+7 (999) 12</div><div class="error-text">Введите номер полностью — не хватает 7 цифр</div></div>
+        <div><div class="field-label">Email</div><div class="input">elena@example.com</div><div class="hint-text">Пришлём подтверждение и ключ</div></div>
+        <div class="confirm">
+          <div class="confirm-icon">✓</div>
+          <div><div class="confirm-title">Номер выбран</div><div class="confirm-text">Стандарт · 17–20 ноября · 3 ночи · 14 700 ₽</div></div>
+        </div>
+        <div class="alert-error">
+          <div class="alert-icon-error">!</div>
+          <div><div class="alert-title-error">Не удалось подтвердить</div><div class="alert-text-error">Проверьте телефон: нужно 11 цифр.</div></div>
+        </div>
+        <div class="btn btn-primary">Подтвердить бронь</div>
+        <div class="btn btn-ghost">Назад</div>
+      </div>
+
+      <div class="card my-booking">
+        <div class="section-title" style="font-size:18px;">Мои брони</div>
+        <div><b>Стандарт с видом на канал</b><span>17–20 ноября · 3 ночи · 14 700 ₽</span></div>
+        <div style="display:flex; gap:10px;">
+          <div class="btn btn-ghost" style="flex:1;">Изменить</div>
+          <div class="btn btn-danger" style="flex:1;">Отменить</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>© 2026 RoomGo. Все права защищены.</div>
+    <div>Помощь · Правила отмены · Контакты</div>
+  </div>
+</div>
+</body>
+</html>
