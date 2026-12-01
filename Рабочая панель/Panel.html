@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">P</div><div class="brand-name">ProjectFlow</div></div>
+    <div class="topnav">
+      <div class="topnav-item active">Рабочая панель</div>
+      <div class="topnav-item">Проекты</div>
+      <div class="topnav-item">Команда</div>
+      <div class="topnav-item">Отчёты</div>
+    </div>
+    <div class="top-right"><div class="search">Поиск по задачам…</div><div class="avatar">АК</div></div>
+  </div>
+
+  <div class="layout">
+    <div class="sidebar">
+      <div class="side-item active"><div class="side-dot"></div>Обзор</div>
+      <div class="side-item">Мои задачи</div>
+      <div class="side-item">Входящие</div>
+      <div class="side-item">Календарь</div>
+      <div class="side-item">Участники</div>
+      <div class="side-item">Настройки</div>
+    </div>
+
+    <div class="main">
+      <div>
+        <div class="section-title">Рабочая панель</div>
+        <div class="section-subtitle">Сводка по проекту «Редизайн клиентского портала»</div>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card"><div class="stat-label">Всего задач</div><div class="stat-value">128</div><div class="stat-delta delta-up">+12 за неделю</div></div>
+        <div class="stat-card"><div class="stat-label">В работе</div><div class="stat-value">34</div><div class="stat-delta delta-up">+4 за неделю</div></div>
+        <div class="stat-card"><div class="stat-label">Просрочено</div><div class="stat-value">6</div><div class="stat-delta delta-down">−2 за неделю</div></div>
+        <div class="stat-card"><div class="stat-label">Выполнено</div><div class="stat-value">88</div><div class="stat-delta delta-up">+9 за неделю</div></div>
+      </div>
+
+      <div class="panel-row">
+        <div class="panel tasks">
+          <div class="panel-header"><div class="panel-title">Список задач</div><div class="panel-link">Все задачи →</div></div>
+          <div class="task-row"><div class="task-check done"></div><div class="task-name done">Собрать требования к дашборду</div><div class="tag tag-low">Низкий</div><div class="task-date">12 ноя</div></div>
+          <div class="task-row"><div class="task-check"></div><div class="task-name">Спроектировать экран списка задач</div><div class="tag tag-high">Высокий</div><div class="task-date">15 ноя</div></div>
+          <div class="task-row"><div class="task-check"></div><div class="task-name">Согласовать палитру с бренд-командой</div><div class="tag tag-mid">Средний</div><div class="task-date">16 ноя</div></div>
+          <div class="task-row"><div class="task-check"></div><div class="task-name">Подготовить компоненты карточек</div><div class="tag tag-mid">Средний</div><div class="task-date">18 ноя</div></div>
+          <div class="task-row"><div class="task-check"></div><div class="task-name">Провести юзабилити-тест прототипа</div><div class="tag tag-high">Высокий</div><div class="task-date">20 ноя</div></div>
+        </div>
+
+        <div class="panel task-card">
+          <div class="task-card-title">Карточка задачи</div>
+          <div class="task-card-desc">Экран списка задач: фильтры, сортировка, массовые действия и пустые состояния.</div>
+          <div class="field"><div class="field-label">Статус</div><div class="field-value">В работе</div></div>
+          <div class="field"><div class="field-label">Исполнитель</div><div class="field-value">Анна Ковалёва</div></div>
+          <div class="field"><div class="field-label">Срок</div><div class="field-value">15 ноября 2026</div></div>
+          <div class="field"><div class="field-label">Прогресс</div><div class="progress-track"><div class="progress-fill"></div></div></div>
+          <div class="btn btn-primary" style="margin-bottom:12px;">Открыть задачу</div>
+          <div class="btn btn-ghost">Добавить подзадачу</div>
+        </div>
+      </div>
+
+      <div class="panel-row">
+        <div class="panel members">
+          <div class="panel-header"><div class="panel-title">Участники</div><div class="panel-link">Пригласить →</div></div>
+          <div class="member-row"><div class="member-avatar av-1">АК</div><div class="member-info"><div class="member-name">Анна Ковалёва</div><div class="member-role">Продуктовый дизайнер</div></div><div class="status status-online">Онлайн</div></div>
+          <div class="member-row"><div class="member-avatar av-2">ДС</div><div class="member-info"><div class="member-name">Дмитрий Соколов</div><div class="member-role">Фронтенд-разработчик</div></div><div class="status status-online">Онлайн</div></div>
+          <div class="member-row"><div class="member-avatar av-3">МП</div><div class="member-info"><div class="member-name">Мария Петрова</div><div class="member-role">Продакт-менеджер</div></div><div class="status status-away">Отошла</div></div>
+          <div class="member-row"><div class="member-avatar av-4">ИЛ</div><div class="member-info"><div class="member-name">Игорь Лебедев</div><div class="member-role">QA-инженер</div></div><div class="status status-online">Онлайн</div></div>
+        </div>
+
+        <div class="panel" style="width: 420px; flex-shrink: 0;">
+          <div class="panel-header"><div class="panel-title">Статистика по неделям</div><div class="panel-link">Отчёт →</div></div>
+          <div class="chart">
+            <div class="bar-wrap"><div class="bar" style="height: 80px;"></div><div class="bar-label">Пн</div></div>
+            <div class="bar-wrap"><div class="bar" style="height: 120px;"></div><div class="bar-label">Вт</div></div>
+            <div class="bar-wrap"><div class="bar" style="height: 60px;"></div><div class="bar-label">Ср</div></div>
+            <div class="bar-wrap"><div class="bar highlight" style="height: 150px;"></div><div class="bar-label">Чт</div></div>
+            <div class="bar-wrap"><div class="bar" style="height: 100px;"></div><div class="bar-label">Пт</div></div>
+            <div class="bar-wrap"><div class="bar" style="height: 40px;"></div><div class="bar-label">Сб</div></div>
+            <div class="bar-wrap"><div class="bar" style="height: 20px;"></div><div class="bar-label">Вс</div></div>
+          </div>
+          <div style="margin-top: 20px; display: flex; justify-content: space-between; font-size: 14px; color: #6B7280;">
+            <span>Среднее в день</span>
+            <span style="font-weight: 700; color: #1F2937;">18,4 задачи</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>© 2026 ProjectFlow. Все права защищены.</div>
+    <div>Поддержка · Документация · Статус сервиса</div>
+  </div>
+</div>
+</body>
+</html>
